@@ -68,6 +68,10 @@ This project implements a comprehensive financial risk analytics and credit scor
 
 4. **Access the dashboard**: Open your browser to `http://localhost:8501`
 
+## 🚀 Live Demo
+
+  https://riskanalytic.streamlit.app/
+
 ## Usage Guide
 
 ### 1. Risk Assessment
